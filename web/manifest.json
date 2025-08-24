@@ -1,0 +1,10 @@
+{
+    "name": "Health & Wellness",
+    "short_name": "Wellness",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F4FBFA",
+    "theme_color": "#2EC4B6",
+    "description": "A big Health & Wellness app built with Flutter for web and mobile."
+  }
+  
